@@ -1,0 +1,10 @@
+{
+  "configurations": [
+    {
+      "name": "Flutter (lib\\services\\api_services.dart)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib\\services\\api_services.dart"
+    }
+  ]
+}
